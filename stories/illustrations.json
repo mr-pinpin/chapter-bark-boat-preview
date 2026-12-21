@@ -6,6 +6,7 @@
   "images/bark-boat/scene-005.webp": "a7c38502cebcf8a7f9d9f850a90c438b1421a5dab2f14af32ee253d1567c1835",
   "images/bark-boat/scene-006.webp": "bcb29d527a328812fe11297a1926b8111f08980836030f28dda448d4eba21804",
   "images/bark-boat/scene-007.webp": "eafdf86bab7841c29a8b16fc72a8727701473c56ce9f7d8e139c7c6690f98f60",
+  "images/bark-boat/scene-008.webp": "374b66c140417ec02d1dfd1c4633937ac2cc4e7b7abff00acac4cc49a1087f47",
   "images/bark-boat/scene-009.webp": "6b62446d2f8fa59cce8db913c4d3dc40398d4ce4dd0a9555c766a01ba0b29da5",
   "images/bark-boat/scene-010.webp": "8533b734dafaa92cfec0bd4224a250c62064dc317dd59f7183d89e3c44fcbd0d",
   "images/bark-boat/scene-011.webp": "02a5e80cff5205edfadc57c24807780f641af335860ee27bbcb892585fdb27a1",
@@ -63,6 +64,9 @@
   "images/bark-boat/scene-148.webp": "39029ce4f9afeb7f32ed6fec5348eb1d2da809c4e28c9a9b95e3b0537b497f66",
   "images/bark-boat/scene-149.webp": "153fc3ec5272ab9da79715d71656cdf714b88bd7b9f74feac87d6d1992834c89",
   "images/bark-boat/scene-150.webp": "a7a20ed136f6f40228d7ac611fea42552c2c6f3d26c1f387fe7e37272a08d24a",
+  "images/bark-boat/scene-151.webp": "b87c1d5fb10bee09cd5a73f68e9fc379a4e9edc27a74a2d8cb52e534c70ca6bf",
+  "images/bark-boat/scene-152.webp": "6f0a2f23e9805e6506aa29f80c90fec4b98d8bffe25f6bf4e5f248ce3f9d6ed6",
+  "images/bark-boat/scene-153.webp": "eb90196923d4755ebb79a4222f73b5eccb01181bf9fdc2eba879d820776d7fba",
   "images/bark-boat/scene-154.webp": "70c14cbc211143905ca1056e7b46708bccb9985ed75c11330a2bbd58bfacb5ff",
   "images/bark-boat/scene-155.webp": "4a91f3f040e337953c7cedd0a750ee812b4635fc794c50908048e33932fcaf85",
   "images/bark-boat/scene-189.webp": "10c10fadf5e6b9245c28061aa89c1f401a80a67b24cf8c436c53594d8ade68f1",
@@ -81,7 +85,9 @@
   "images/bark-boat/scene-202.webp": "c360985d69ec3982e28ff6aabc5a8423e4d98dc3603ce0cda7ff5efb0c3c29bb",
   "images/bark-boat/scene-203.webp": "f00c71afaa0ef0b9ed161e598007e37c07c0d3548b4c9757d14a1083835caba3",
   "images/bark-boat/scene-204.webp": "6e9a2fd29f1defc0424511792c009056ed0889600142fb00aad95248fe7a29fc",
+  "images/bark-boat/scene-205.webp": "f2484b7f9ec0997f61bc7180a31635375be6274168891d52ceb6f3e8b4dc910b",
   "images/bark-boat/scene-206.webp": "42078e032f86d35ce33aff07fc5cfb94ad34726df831255998cc570af856bdc3",
+  "images/bark-boat/scene-207.webp": "66ba775a3afc98ace6049b5212f99d0d83e28e05927e0281d28276c9727e1ac9",
   "images/bark-boat/title-ru.webp": "5d1531568f941905795fe7620ea09849bb4d9e195ed6f4feb12720bc53363c45",
   "images/bark-boat/miniature.webp": "84b7699c5e7a82c8a9e5a958d152521a40a39a1ea2942a37c792488e2654de1d"
 }
