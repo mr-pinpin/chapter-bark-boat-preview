@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <script>
+    const bookURL = new URL(location.href);
+    bookURL.searchParams.set("story", "bark-boat");
+    bookURL.searchParams.set("lang", "ru");
+    bookURL.searchParams.delete("chapter");
+    history.replaceState(null, "", bookURL);
+  </script>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbfcfa">
+  <meta name="description" content="Мистер Пин-Пин. Кораблик из коры. Предпросмотр.">
+  <title>Кораблик из коры · ПРЕДПРОСМОТР</title>
+  <link rel="icon" href="images/bark-boat/miniature.webp" type="image/webp">
+  <link rel="stylesheet" href="reader.css?v=elder-cycle-20260922">
+  <link rel="stylesheet" href="editorial.css?v=timber-tractor-1">
+  <link rel="stylesheet" href="edition.css?v=title-covers-map-2">
+  <link id="paper-styles" rel="stylesheet" href="paper.css?v=title-covers-map-2" media="print">
+  <link rel="stylesheet" href="print.css?v=chapter-library" media="print">
+  <link rel="stylesheet" href="reader-navigation.css?v=bath-magic-20261002">
+  <script src="locale.js?v=margin-preview" defer></script>
+  <script src="chapter-editions.js?v=chapter-two" defer></script>
+  <script src="standalone-stories.js?v=20261003-bath-r24" defer></script>
+  <script src="title-covers.js?v=20261002-bath-cover2" defer></script>
+  <script src="reader.js?v=bath-magic-20261002" defer></script>
+  <style>
+    #reader-controls .language-selector{display:none}
+    #reader-controls #reader-map{justify-content:center;font-size:15px}
+    .story-section-nav{scroll-margin-top:1rem}
+    @media(max-width:600px){#reader-controls{justify-content:center}}
+    .preview-banner{position:relative;z-index:50;background:#2f4a3a;color:#fbfcfa;font:15px/1.4 Georgia,serif;text-align:center;padding:.45rem .8rem}.missing-art{margin:1.2rem auto;padding:2.2rem 1rem;max-width:36rem;border:2px dashed #b9b2a2;border-radius:12px;color:#6b6457;font:italic 17px/1.4 Georgia,serif;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="preview-banner" role="note"><strong>ПРЕДПРОСМОТР</strong> · черновая редакция: показаны только проверенные иллюстрации, остальные страницы помечены «Иллюстрация готовится».</div>
+  <aside id="reader-controls" class="toolbar" aria-label="Навигация по книге">
+    <a id="reader-map" href="#contents"><i data-lucide="list" aria-hidden="true"></i><span>Оглавление</span></a>
+    <div class="language-selector reader-current-language">
+      <button id="language-toggle" type="button" data-lang="ru" title="Язык: Русский" aria-label="Язык: Русский" aria-expanded="false" aria-controls="reader-languages"></button>
+    </div>
+    <div id="reader-languages" class="language-selector" role="group" aria-label="Язык" hidden>
+      <button type="button" data-lang="en" lang="en" title="English" aria-label="English" aria-pressed="false"></button>
+      <button type="button" data-lang="es" lang="es" title="Español" aria-label="Español" aria-pressed="false"></button>
+      <button type="button" data-lang="ru" lang="ru" title="Русский" aria-label="Русский" aria-pressed="true"></button>
+    </div>
+  </aside>
+  <button id="preview" hidden aria-pressed="false" disabled></button>
+  <button id="print" hidden disabled></button>
+  <div class="reading-progress" aria-hidden="true"><div id="progress"></div></div>
+  <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
+  <main id="reader" aria-busy="true"><p class="loading" role="status">Загрузка книги…</p></main>
+  <nav class="reader-footer" aria-label="Навигация по книге"><a id="reader-map-end" href="#contents"><i data-lucide="list" aria-hidden="true"></i><span>К оглавлению</span></a></nav>
+
+  <script src="icons.js"></script>
+</body>
+</html>
